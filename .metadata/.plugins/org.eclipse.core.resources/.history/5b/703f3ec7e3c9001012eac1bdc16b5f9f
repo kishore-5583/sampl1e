@@ -1,0 +1,6 @@
+package com.ait.Repositories;
+
+public class studentRepo extends CrudRepository<String , Integer> {
+	
+
+}
